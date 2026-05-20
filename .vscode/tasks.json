@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Local AI Agent on File",
+      "type": "shell",
+      "command": "npm run start -- ${relativeFile} \"${input:agentPrompt}\"",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "agentPrompt",
+      "type": "promptString",
+      "description": "What should the agent do to this file?"
+    }
+  ]
+}
